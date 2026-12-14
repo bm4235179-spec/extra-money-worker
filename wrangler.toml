@@ -1,7 +1,8 @@
-name = "extra-money-worker"
+name = "knife-hit-worker"
 main = "worker.js"
-compatibility_date = "2024-01-01"
+compatibility_date = "2026-01-01"
 
 [[d1_databases]]
 binding = "DB"
-database_id = "8b9b4317-3735-4a87-a531-11e4ee3956bc"
+database_name = "Knife-hit-db"
+database_id = "YOUR_KNIFE_HIT_DB_ID"
